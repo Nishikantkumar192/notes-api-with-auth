@@ -10,7 +10,6 @@ const notesRouter=require("./routes/notesRoute.js");
 const cookieParser=require("cookie-parser");
 const ExpressError=require("./utils/ExpressError.js");
 const cors=require("cors");
-// const allowedOrigin=["http://localhost:5173"];
 app.use(cors({origin:"https://notes-api-with-auth.vercel.app",credentials:true}))
 app.use(express.urlencoded({extended:true}));
 app.use(express.json());
